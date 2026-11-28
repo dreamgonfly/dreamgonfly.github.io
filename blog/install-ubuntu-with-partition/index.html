@@ -35,10 +35,10 @@
   
   
     
-    <link rel="stylesheet" href="/css/post.min.3b28d14676e4769849164baf362f2b0aa069ab25702fef98f0c4227cb68d74cd.css" integrity="sha256-OyjRRnbkdphJFkuvNi8rCqBpqyVwL&#43;&#43;Y8MQifLaNdM0="/>
+    <link rel="stylesheet" href="/blog/css/post.min.3b28d14676e4769849164baf362f2b0aa069ab25702fef98f0c4227cb68d74cd.css" integrity="sha256-OyjRRnbkdphJFkuvNi8rCqBpqyVwL&#43;&#43;Y8MQifLaNdM0="/>
   
     
-    <link rel="stylesheet" href="/css/custom.min.e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.css" integrity="sha256-47DEQpj8HBSa&#43;/TImW&#43;5JCeuQeRkm5NMpJWZG3hSuFU="/>
+    <link rel="stylesheet" href="/blog/css/custom.min.e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.css" integrity="sha256-47DEQpj8HBSa&#43;/TImW&#43;5JCeuQeRkm5NMpJWZG3hSuFU="/>
   
   
    
@@ -139,23 +139,23 @@ if (!doNotTrack) {
 <p>중요한 데이터를 백업하는 것을 잊지 마세요.</p>
 <h3 id="1-부팅하기">1. 부팅하기<a class="anchor" href="#1-부팅하기">#</a></h3>
 <p>USB 등 Ubuntu 설치 장치(Ubuntu Installation media)로 컴퓨터를 부팅합니다. 저는 <a href="https://unetbootin.github.io/">UNetbootin</a>로 만든 부팅용 Live USB(bootable Live USB drive)를 사용했습니다.</p>
-<p><img src="/images/install-ubuntu-with-partition/KURnS.png" alt="Installation type"></p>
+<p><img src="/blog/images/install-ubuntu-with-partition/KURnS.png" alt="Installation type"></p>
 <p>BIOS/UEFI 모드로 진입해서 부트 메뉴에서 부트 로더를 선택합니다. 이 때 USB에 부트 로더가 BIOS와 UEFI 모드 두 종류 있는 것을 볼 수 있습니다. 제 경우에는 <code>Samsumg Type-C 1100</code> (제가 가진 USB 이름)과 <code>UEFI: Samsumg Type-C 1100</code>가 있었습니다. 이 중 UEFI 모드를 선택합니다.</p>
 <h3 id="2-설치-유형-선택하기">2. 설치 유형 선택하기<a class="anchor" href="#2-설치-유형-선택하기">#</a></h3>
-<p><img src="/images/install-ubuntu-with-partition/KURnS.png" alt="Installation type"></p>
+<p><img src="/blog/images/install-ubuntu-with-partition/KURnS.png" alt="Installation type"></p>
 <p>설치 과정 중 4번째까지 진행하면 설치 유형 선택 창이 나타납니다. 이 과정이 제일 중요합니다. 파티션을 나누어 설치하기 위해서는 여기서 &ldquo;Something else&quot;를 선택합니다.</p>
 <h3 id="3-파티션-나누기">3. 파티션 나누기<a class="anchor" href="#3-파티션-나누기">#</a></h3>
-<p><img src="/images/install-ubuntu-with-partition/3DBJC.png" alt="Partitioning"></p>
+<p><img src="/blog/images/install-ubuntu-with-partition/3DBJC.png" alt="Partitioning"></p>
 <p><code>/dev/sda</code>와 같은 이름의 스토리지를 볼 수 있습니다. 파티션을 처음부터 다시 나누고 싶다면 <code>New Parition Table...</code>을 선택합니다. 이렇게 하면 모든 디스크 영역이 free space로 바뀌게 됩니다. 이미 있는 파티션을 수정하여 새 파티션을 만들 수도 있습니다.</p>
 <blockquote>
 <h4 id="참고-devsda의-의미">참고: <code>/dev/sda</code>의 의미</h4>
 <p><code>/dev/</code>는 device의 약자로 Unix에서 모든 장치 파일을 담고 있는 디렉터리입니다. Unix는 접근 가능한 모든 것을 읽고 쓸 수 있는 파일로 취급합니다. <code>sd</code>는 <code>SCSI device</code>라는 뜻입니다. SCSI는 Small Computer System Interface의 약자로 하드 디스크 등 주변기기와 컴퓨터를 연결하기 위한 인터페이스입니다. 이후 <code>sd</code>는 데이터를 담는 모든 장치를 뜻하는 용어로 쓰이게 되었습니다. <code>sda</code>, <code>sdb</code>, <code>sdc</code> 등으로 장치를 구분합니다.</p>
 </blockquote>
 <h3 id="3-1-swap-파티션">3-1. Swap 파티션<a class="anchor" href="#3-1-swap-파티션">#</a></h3>
-<p><img src="/images/install-ubuntu-with-partition/lNmDo.png" alt="Swap Partition"></p>
+<p><img src="/blog/images/install-ubuntu-with-partition/lNmDo.png" alt="Swap Partition"></p>
 <p>Swap 파티션은 메모리가 부족하거나 컴퓨터가 잠자기 모드일 때 메모리 페이지를 담는 파티션입니다. 사용성을 위해 Swap 파티션을 만드는 것을 추천합니다. Swap 파티션의 크기는 메인 메모리 크기보다 커야 잠자기 모드를 사용할 수 있습니다. 또한, Swap 파티션의 위치는 디스크의 끝에 둘 수도 있지만 이 경우 속도가 느려집니다.</p>
 <h3 id="3-2-root-파티션">3-2 Root 파티션<a class="anchor" href="#3-2-root-파티션">#</a></h3>
-<p><img src="/images/install-ubuntu-with-partition/f9AS5.png" alt="Root partition"></p>
+<p><img src="/blog/images/install-ubuntu-with-partition/f9AS5.png" alt="Root partition"></p>
 <p>루트 파일 시스템 <code>/</code>을 위한 파티션을 만듭니다. 이 곳에는 커널, 부트 파일, 시스템 파일, 커멘드 라인 유틸리티, 라이브러리, 시스템 설정과 로그 파일 등이 들어갑니다. 보통 10 ~ 20GB면 충분하지만 도커 이미지가 디폴트로 시스템 영역에 저장되기 때문에 저는 첨부된 사진보다 더 큰 영역을 할당했습니다. Root 파티션을 생성할 때 제가 쓴 파라미터들은 다음과 같습니다.</p>
 <ul>
 <li>Type for the new partition: Primary</li>
@@ -168,7 +168,7 @@ if (!doNotTrack) {
 <p>파티션에는 Primary와 Logical 두 가지 유형이 있습니다. 가장 큰 차이는 primary 파티션만이 BIOS가 부트 로더를 찾는 위치로 지정할 수 있다는 것입니다. 즉, primary 파티션에서만 부팅할 수 있으므로 운영체제는 주로 primary 파티션에 담깁니다. 일반적으로, 디스크 드라이브는 최대 4개의 primary 파티션을 갖거나 3개의 primary, 1개의 extended 파티션을 가질 수 있습니다. Logical 파티션의 개수에는 제한이 없습니다.</p>
 </blockquote>
 <blockquote>
-<p><img src="/images/install-ubuntu-with-partition/logical-vs-primary-3.png" alt="Logical vs. Primary"></p>
+<p><img src="/blog/images/install-ubuntu-with-partition/logical-vs-primary-3.png" alt="Logical vs. Primary"></p>
 </blockquote>
 <blockquote>
 <p>참고로, parimary 파티션과 logical 파티션의 구분은 MBR 디스크에서만 존재합니다. GPT 디스크에는 primary 파티션만 있습니다.</p>
@@ -178,11 +178,11 @@ if (!doNotTrack) {
 <h3 id="3-4-efi-파티션">3-4 EFI 파티션<a class="anchor" href="#3-4-efi-파티션">#</a></h3>
 <p>UEFI 모드로 설치할 때는 반드시 독립된 EFI 파티션이 필요합니다. 이 파티션은 FAT32 포맷으로 구성하고 300MB ~ 500MB 정도의 공간만 할당하면 됩니다.</p>
 <p>ESP라고도 불리는 EFI System Partition은 컴퓨터가 부팅될 때 UEFI 펌웨어가 운영체제와 유틸리지를 시작하기 위해 필요한 파일들을 저장하는 곳입니다. ESP에는 부트 로더나 커널 이미지, 디바이스 드라이버, 운영체제 전에 실행되는 시스템 유틸리티 프로그램 등이 들어있습니다.</p>
-<p><img src="/images/install-ubuntu-with-partition/efi-partition.png" alt="EFI partition"></p>
+<p><img src="/blog/images/install-ubuntu-with-partition/efi-partition.png" alt="EFI partition"></p>
 <p>참고로 BIOS 모드 설치 시에는 EFI 시스템 파티션 대신 <code>/boot</code> 디렉터리에 마운트된 ext4 형식의 파티션이 필요합니다.</p>
 <h3 id="3-5-부트-로더-설치-장치">3-5 부트 로더 설치 장치<a class="anchor" href="#3-5-부트-로더-설치-장치">#</a></h3>
 <p>부트 로더를 설치할 장치는 디폴트로 둡니다. 직접 설정한다면 특정 파티션이 아니라 디스크 전체를 선택해야 합니다.</p>
-<p><img src="/images/install-ubuntu-with-partition/psm5Z.png" alt="Partitioning result"></p>
+<p><img src="/blog/images/install-ubuntu-with-partition/psm5Z.png" alt="Partitioning result"></p>
 <h2 id="트러블-슈팅">트러블 슈팅<a class="anchor" href="#트러블-슈팅">#</a></h2>
 <p>모든 일이 순조롭게 흘러간다면 이 블로그 글을 쓰는 일도 없었을 것입니다. OS 재설치를 하며 겪은 이슈들과 해결한 방법을 정리해 보겠습니다.</p>
 <h3 id="separate-boot-loader-code-error">Separate Boot loader Code Error<a class="anchor" href="#separate-boot-loader-code-error">#</a></h3>
@@ -220,7 +220,7 @@ if (!doNotTrack) {
 <ul class="tags__list">
     
     <li class="tag__item">
-        <a class="tag__link" href="https://dreamgonfly.github.io/tags/ubuntu/">ubuntu</a>
+        <a class="tag__link" href="https://dreamgonfly.github.io/blog/tags/ubuntu/">ubuntu</a>
     </li></ul>
 
  <div class="pagination">
@@ -270,7 +270,7 @@ if (!doNotTrack) {
       <a class="social-icons__link" title="Twitter"
          href="https://twitter.com/dreamgonfly"
          target="_blank" rel="noopener">
-        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/images/social/twitter.svg')"></div>
+        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/blog/images/social/twitter.svg')"></div>
       </a>
     
   
@@ -279,7 +279,7 @@ if (!doNotTrack) {
       <a class="social-icons__link" title="GitHub"
          href="https://github.com/dreamgonfly"
          target="_blank" rel="noopener">
-        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/images/social/github.svg')"></div>
+        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/blog/images/social/github.svg')"></div>
       </a>
     
   
@@ -288,7 +288,7 @@ if (!doNotTrack) {
       <a class="social-icons__link" title="Email"
          href="mailto:dreamgonfly@gmail.com"
          target="_blank" rel="noopener">
-        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/images/social/email.svg')"></div>
+        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/blog/images/social/email.svg')"></div>
       </a>
     
   
@@ -297,7 +297,7 @@ if (!doNotTrack) {
       <a class="social-icons__link" title="Facebook"
          href="https://facebook.com/dreamgonfly"
          target="_blank" rel="noopener">
-        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/images/social/facebook.svg')"></div>
+        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/blog/images/social/facebook.svg')"></div>
       </a>
     
   
@@ -312,7 +312,7 @@ if (!doNotTrack) {
       <a class="social-icons__link" title="LinkedIn"
          href="https://www.linkedin.com/in/dreamgonfly"
          target="_blank" rel="noopener">
-        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/images/social/linkedin.svg')"></div>
+        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/blog/images/social/linkedin.svg')"></div>
       </a>
     
   
@@ -368,7 +368,7 @@ if (!doNotTrack) {
    
 
   
-  <script src="/js/index.min.49e4d8a384357d9b445b87371863419937ede9fa77737522ffb633073aebfa44.js" integrity="sha256-SeTYo4Q1fZtEW4c3GGNBmTft6fp3c3Ui/7YzBzrr&#43;kQ=" crossorigin="anonymous"></script>
+  <script src="/blog/js/index.min.49e4d8a384357d9b445b87371863419937ede9fa77737522ffb633073aebfa44.js" integrity="sha256-SeTYo4Q1fZtEW4c3GGNBmTft6fp3c3Ui/7YzBzrr&#43;kQ=" crossorigin="anonymous"></script>
   
   
   <script src="https://unpkg.com/prismjs@1.20.0/components/prism-core.min.js"></script>
@@ -378,7 +378,7 @@ if (!doNotTrack) {
     data-autoloader-path="https://unpkg.com/prismjs@1.20.0/components/"></script>
 
   
-    <script src="/js/table-of-contents.js"></script>
+    <script src="/blog/js/table-of-contents.js"></script>
   
 
 

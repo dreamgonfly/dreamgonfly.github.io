@@ -35,10 +35,10 @@
   
   
     
-    <link rel="stylesheet" href="/css/post.min.3b28d14676e4769849164baf362f2b0aa069ab25702fef98f0c4227cb68d74cd.css" integrity="sha256-OyjRRnbkdphJFkuvNi8rCqBpqyVwL&#43;&#43;Y8MQifLaNdM0="/>
+    <link rel="stylesheet" href="/blog/css/post.min.3b28d14676e4769849164baf362f2b0aa069ab25702fef98f0c4227cb68d74cd.css" integrity="sha256-OyjRRnbkdphJFkuvNi8rCqBpqyVwL&#43;&#43;Y8MQifLaNdM0="/>
   
     
-    <link rel="stylesheet" href="/css/custom.min.e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.css" integrity="sha256-47DEQpj8HBSa&#43;/TImW&#43;5JCeuQeRkm5NMpJWZG3hSuFU="/>
+    <link rel="stylesheet" href="/blog/css/custom.min.e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.css" integrity="sha256-47DEQpj8HBSa&#43;/TImW&#43;5JCeuQeRkm5NMpJWZG3hSuFU="/>
   
   
    
@@ -177,7 +177,7 @@ CMD [ &quot;uvicorn&quot;, &quot;api:app&quot;, &quot;--host&quot;, &quot;0.0.0.
 <h3 id="personal-access-token-pat-생성하기">Personal access token (PAT) 생성하기<a class="anchor" href="#personal-access-token-pat-생성하기">#</a></h3>
 <p>Personal access token은 비밀번호를 대체하여 사용자를 인증합니다.</p>
 <p>Github Settings &gt; Developer settings &gt; Personal access tokens에서 생성할 수 있습니다.</p>
-<p><img src="/images/deploying-web-app-to-gke-cluster/personal_access_tokens_tab.png" alt="personal_access_tokens_tab"></p>
+<p><img src="/blog/images/deploying-web-app-to-gke-cluster/personal_access_tokens_tab.png" alt="personal_access_tokens_tab"></p>
 <h3 id="docker-login">Docker login<a class="anchor" href="#docker-login">#</a></h3>
 <p>위에서 생성한 토큰을 GITHUB_TOKEN.txt에 저장하고 아래 명령어로 로그인합니다.</p>
 <pre><code class="language-bash">$ cat ~/GITHUB_TOKEN.txt | docker login https://docker.pkg.github.com -u USERNAME --password-stdin
@@ -286,7 +286,7 @@ spec:
 <li>NEGs which hold a list of Pod IPs from each Service as endpoints. These are created as a result of the <code>my-discounted-products</code> and <code>my-products</code> Services. The following diagram provides an overview of the Ingress to Compute Engine resource mappings.</li>
 </ul>
 </blockquote>
-<p><img src="/images/deploying-web-app-to-gke-cluster/gke-ingress-mapping.svg" alt="gke-ingress-mapping"></p>
+<p><img src="/blog/images/deploying-web-app-to-gke-cluster/gke-ingress-mapping.svg" alt="gke-ingress-mapping"></p>
 <h2 id="credential">Credential<a class="anchor" href="#credential">#</a></h2>
 <p>마지막으로 서비스에 HTTPS로 접근하기 위해 인증서 설정 단계가 남았습니다. 이 단계를 진행하기 위해서는 먼저 두가지 조건이 필요합니다. 이 글에서 이 두 가지는 생략했습니다.</p>
 <ul>
@@ -332,11 +332,11 @@ spec:
 <ul>
 <li>인증서 발급 중</li>
 </ul>
-<p><img src="/images/deploying-web-app-to-gke-cluster/provisioning.png" alt="provisioning"></p>
+<p><img src="/blog/images/deploying-web-app-to-gke-cluster/provisioning.png" alt="provisioning"></p>
 <ul>
 <li>인증서 발급 완료</li>
 </ul>
-<p><img src="/images/deploying-web-app-to-gke-cluster/active.png" alt="active"></p>
+<p><img src="/blog/images/deploying-web-app-to-gke-cluster/active.png" alt="active"></p>
 <h2 id="references">References<a class="anchor" href="#references">#</a></h2>
 <ul>
 <li>GKE Ingress for HTTP(S) Load Balancing: <a href="https://cloud.google.com/kubernetes-engine/docs/concepts/ingress">https://cloud.google.com/kubernetes-engine/docs/concepts/ingress</a></li>
@@ -353,10 +353,10 @@ spec:
 <ul class="tags__list">
     
     <li class="tag__item">
-        <a class="tag__link" href="https://dreamgonfly.github.io/tags/kubernetes/">kubernetes</a>
+        <a class="tag__link" href="https://dreamgonfly.github.io/blog/tags/kubernetes/">kubernetes</a>
     </li>
     <li class="tag__item">
-        <a class="tag__link" href="https://dreamgonfly.github.io/tags/gcp/">gcp</a>
+        <a class="tag__link" href="https://dreamgonfly.github.io/blog/tags/gcp/">gcp</a>
     </li></ul>
 
  <div class="pagination">
@@ -406,7 +406,7 @@ spec:
       <a class="social-icons__link" title="Twitter"
          href="https://twitter.com/dreamgonfly"
          target="_blank" rel="noopener">
-        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/images/social/twitter.svg')"></div>
+        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/blog/images/social/twitter.svg')"></div>
       </a>
     
   
@@ -415,7 +415,7 @@ spec:
       <a class="social-icons__link" title="GitHub"
          href="https://github.com/dreamgonfly"
          target="_blank" rel="noopener">
-        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/images/social/github.svg')"></div>
+        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/blog/images/social/github.svg')"></div>
       </a>
     
   
@@ -424,7 +424,7 @@ spec:
       <a class="social-icons__link" title="Email"
          href="mailto:dreamgonfly@gmail.com"
          target="_blank" rel="noopener">
-        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/images/social/email.svg')"></div>
+        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/blog/images/social/email.svg')"></div>
       </a>
     
   
@@ -433,7 +433,7 @@ spec:
       <a class="social-icons__link" title="Facebook"
          href="https://facebook.com/dreamgonfly"
          target="_blank" rel="noopener">
-        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/images/social/facebook.svg')"></div>
+        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/blog/images/social/facebook.svg')"></div>
       </a>
     
   
@@ -448,7 +448,7 @@ spec:
       <a class="social-icons__link" title="LinkedIn"
          href="https://www.linkedin.com/in/dreamgonfly"
          target="_blank" rel="noopener">
-        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/images/social/linkedin.svg')"></div>
+        <div class="social-icons__icon" style="background-image: url('https://dreamgonfly.github.io/blog/images/social/linkedin.svg')"></div>
       </a>
     
   
@@ -493,7 +493,7 @@ spec:
    
 
   
-  <script src="/js/index.min.49e4d8a384357d9b445b87371863419937ede9fa77737522ffb633073aebfa44.js" integrity="sha256-SeTYo4Q1fZtEW4c3GGNBmTft6fp3c3Ui/7YzBzrr&#43;kQ=" crossorigin="anonymous"></script>
+  <script src="/blog/js/index.min.49e4d8a384357d9b445b87371863419937ede9fa77737522ffb633073aebfa44.js" integrity="sha256-SeTYo4Q1fZtEW4c3GGNBmTft6fp3c3Ui/7YzBzrr&#43;kQ=" crossorigin="anonymous"></script>
   
   
   <script src="https://unpkg.com/prismjs@1.20.0/components/prism-core.min.js"></script>
@@ -503,7 +503,7 @@ spec:
     data-autoloader-path="https://unpkg.com/prismjs@1.20.0/components/"></script>
 
   
-    <script src="/js/table-of-contents.js"></script>
+    <script src="/blog/js/table-of-contents.js"></script>
   
 
 
