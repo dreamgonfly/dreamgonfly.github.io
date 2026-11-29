@@ -34,7 +34,9 @@
         ul { margin: .3rem 0 0; padding-left: 1.2rem; }
         li p { margin: 0; }
         h1:first-child + ul { list-style: none; padding: 0; margin-bottom: .5rem; color: var(--slate); }
-        @media (max-width: 600px) { main { padding: 2.5rem 1.1rem 3.5rem; } body { font-size: 16px; } }
+        footer { max-width: 46rem; margin: 0 auto; padding: 0 1.5rem 3rem; font-size: .9rem; }
+        footer a { color: var(--slate); }
+        @media (max-width: 600px) { main { padding: 2.5rem 1.1rem 3.5rem; } footer { padding: 0 1.1rem 2.5rem; } body { font-size: 16px; } }
     </style>
 </head>
 
@@ -269,9 +271,11 @@
         <p>Jun 2017 – Aug 2017</p>
         <nav aria-label="Links">
             <a href="/cv.pdf"><strong>CV (PDF)</strong></a>
-            <a href="/blog/">Blog</a>
         </nav>
     </main>
+    <footer>
+        <a href="/blog/">Blog</a>
+    </footer>
 </body>
 
 </html>
